@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>プライバシーポリシー · Signal Atlas</title>
+<link rel="icon" href="../../icon.png">
+<link rel="stylesheet" href="../../style.css">
+<link rel="alternate" hreflang="en" href="../../privacy/">
+<link rel="alternate" hreflang="zh-Hans" href="../../privacy/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="../../privacy/zh-hant/">
+<link rel="alternate" hreflang="ja" href="../../privacy/ja/">
+<link rel="alternate" hreflang="ko" href="../../privacy/ko/">
+<link rel="alternate" hreflang="de" href="../../privacy/de/">
+<link rel="alternate" hreflang="fr" href="../../privacy/fr/">
+<link rel="alternate" hreflang="es" href="../../privacy/es/">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="../../"><img src="../../icon.png" alt="" width="32" height="32">Signal Atlas</a>
+<nav class="langs" aria-label="Language"><a href="../../privacy/" lang="en" hreflang="en">English</a><a href="../../privacy/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../../privacy/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../../privacy/ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="../../privacy/ko/" lang="ko" hreflang="ko">한국어</a><a href="../../privacy/de/" lang="de" hreflang="de">Deutsch</a><a href="../../privacy/fr/" lang="fr" hreflang="fr">Français</a><a href="../../privacy/es/" lang="es" hreflang="es">Español</a></nav>
+</header>
+<main>
+<h1>プライバシーポリシー</h1>
+<p class="meta">施行日：2026 年 12 月 10 日</p>
+<p>Signal Atlas は、iPhone 向けのアマチュア無線衛星と SSTV（スロースキャンテレビ）のアプリで、個人の開発者（以下「私」）が制作しています。このポリシーでは、アプリが何を保存し、どこに保存し、いつインターネットに接続するかを説明します。</p>
+<p class="summary">要点：アカウントなし、広告なし、解析なし、トラッキングなし。位置情報、録音、画像はお使いの端末にとどまります。アプリに保存したものが私に送られることはありません。</p>
+<h2>アプリが保存するものと保存場所</h2>
+<p>お使いの端末の、アプリ専用の保存領域に保存されるもの：</p>
+<ul><li>観測地点と設定（コールサインを入力した場合はそれも含む）</li><li>フォロー中の衛星と、そのためにダウンロードした軌道データ、パス予報、送信機リスト</li><li>受信記録：各セッションの元の録音、デコードした画像、画質調整したコピー、記念カード、受信時刻、そして（オフにしない限り）受信場所</li><li>記録：追跡したパス、コレクション、モールス練習の進み具合、コールサイン記録、追加したレピーター</li><li>レピーター一覧（ダウンロードした場合）</li></ul>
+<p>アプリを削除すると、これらのデータも削除されます。iCloud バックアップなど端末自体のバックアップを使っている場合、そのバックアップにアプリのデータが含まれることがあり、Apple アカウントの設定に従って保管されます。私はこれらのバックアップにアクセスできません。</p>
+<h2>アプリがインターネットに接続するとき</h2>
+<p>Signal Atlas は、データを取得したあとはオフラインで動作します。接続するのは公開データをダウンロードするときだけで、これらのリクエストには位置情報も、アプリに保存したものも一切含まれません。</p>
+<ul><li><strong>軌道データ</strong>：CelesTrak（celestrak.org）から。CelesTrak に接続できないときは AMSAT（amsat.org）から。</li><li><strong>衛星の送信機と運用状況</strong>：SatNOGS DB（db.satnogs.org）から。Libre Space Foundation が運営するオープンなデータベースです。</li><li><strong>宇宙天気</strong>：短波伝搬ツールのために、NOAA の宇宙天気予報センター（swpc.noaa.gov）から。そのツールを開いているあいだだけ取得します。</li><li><strong>レピーター一覧</strong>：HearHam.com から。「ダウンロード」または「更新」をタップしたときだけ取得します。レピーターまでの距離は端末上で計算します。</li></ul>
+<p>ほかのインターネット通信と同じく、これらのサービスからはお使いの IP アドレスが見えます。いずれも私が運営していない公開サービスです。受け取ったデータは端末に保存されるので、接続がなくてもアプリは動き続けます。</p>
+<h2>位置情報</h2>
+<p>観測地点に「現在地を使う」を選ぶと、Signal Atlas は位置情報へのアクセスを求めます。位置情報は端末上で、衛星がいつどこに現れるかを計算し、コンパスを真北に合わせるために使われます。代わりに座標を入力したり、場所を選んだりすることもできます。位置情報はどこにも送信されません。</p>
+<p>受信記録は、記録に表示できるよう、受信した場所と一緒に保存されます。「設定 → プライバシー」で、新しい受信記録を座標なしで保存したり、すべての記録から座標を消去したりできます。</p>
+<h2>マイクとオーディオ</h2>
+<p>マイク、または無線機からのケーブルのオーディオ入力は、SSTV やモールス符号を受信しているとき、またはオーディオテストを実行しているときだけ使われます。音は iPhone 上で画像や文字に変換されます。各受信記録の元の録音はアプリの保存領域に残るので、あとでデコードし直せます。受信記録と一緒に削除することもできます。何もアップロードされません。</p>
+<p><strong>端末の音声。</strong> 端末自身が再生している音（Safari で開いたオンライン SDR 受信機など）をデコードするには、システムのパネルから Signal Atlas への画面ブロードキャストを開始します。ブロードキャスト拡張機能が読み取るのは App の音声だけで、画面の内容やマイクは使いません。音声は端末上の App に渡されます。ブロードキャストを止めると終了します。何もアップロードされません。</p>
+<p>ほかのアプリに切り替えても受信は続くので、パスの途中で途切れることはありません。受信中であることは画面に表示され、停止するまで続きます。</p>
+<h2>写真とファイル</h2>
+<p>受信した画像やカードが写真ライブラリに追加されるのは、「保存」をタップしたときだけです。アプリが求めるのは写真を追加する許可だけで、ライブラリを読み取る許可は求めません。音声ファイルや、SSTV で送る画像を選ぶときは、システムのピッカーがその 1 ファイルだけをアプリに渡します。</p>
+<h2>コンパスとモーション</h2>
+<p>コンパスとアンテナの指向ガイドは、画面に表示されているあいだ端末の向きを読み取ります。読み取った値はメモリ上で使われるだけで、保存されません。</p>
+<h2>通知</h2>
+<p>パスと告知済みの SSTV イベントのリマインダーは、端末上でスケジュールされます。プッシュサーバーはなく、私から通知が届くことはありません。</p>
+<h2>共有と書き出し</h2>
+<p>画像やカードを共有するとき、またはレピーターを CHIRP ファイルとして書き出すときは、システムの共有シートが開き、送り先はあなたが選びます。アプリが自分から何かを送ることはありません。</p>
+<h2>アプリがしないこと</h2>
+<ul><li>アカウントもサインインもありません。</li><li>広告、解析、クラッシュレポートサービス、アプリやウェブサイトをまたいだトラッキングはありません。</li><li>データの販売や共有はしません。そもそも私はデータを受け取っていません。</li></ul>
+<h2>お子さまについて</h2>
+<p>Signal Atlas はあらゆる年齢の方に向けた趣味のツールで、13 歳未満の子どもを対象としたものではありません。誰からも個人情報を収集しません。</p>
+<h2>選べること</h2>
+<p>位置情報、マイク、写真、通知は、iPhone の「設定」アプリでいつでもオン・オフを切り替えられます。受信記録はアプリ内で削除でき、「設定 → プライバシー」で記録から座標を消去でき、アプリを削除すれば保存されたものはすべて消えます。</p>
+<h2>ポリシーの変更</h2>
+<p>このポリシーを変更した場合は、新しい施行日とともにこのページに掲載します。</p>
+<h2>お問い合わせ</h2>
+<p>プライバシーに関するお問い合わせ：<a href="mailto:bh4gzr@gmail.com">bh4gzr@gmail.com</a></p>
+</main>
+<footer>
+<a href="../../support/ja/">Signal Atlas サポート</a>
+<span aria-hidden="true">·</span>
+<a href="mailto:bh4gzr@gmail.com">bh4gzr@gmail.com</a>
+</footer>
+</body>
+</html>
